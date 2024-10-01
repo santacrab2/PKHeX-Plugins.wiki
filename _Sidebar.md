@@ -1,6 +1,6 @@
 **Information**
 * [Introduction](https://github.com/santacrab2/PKHeX-Plugins/wiki)
-* [How does Auto-Legality Mod (ALM) work?](https://github.com/architdate/PKHeX-Plugins/wiki/How-does-Auto-Legality-Mod-(ALM)-work?)
+* [How does Auto-Legality Mod (ALM) work?](https://github.com/santacrab2/PKHeX-Plugins/wiki/How-does-Auto-Legality-Mod-(ALM)-work%3F)
 * [FAQ & Troubleshooting](https://github.com/santacrab2/PKHeX-Plugins/wiki/FAQ-and-Troubleshooting)
 
 **Installation / Configuration**
