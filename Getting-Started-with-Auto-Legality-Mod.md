@@ -31,4 +31,4 @@ There are several ways to import a Showdown set into ALM. If you are importing o
 - Holding `Ctrl + Shift` while clicking `Legalize Active Pokémon` will try to legalize all boxes.
 
 ## My set is still not working!    
-If your set is legal on Pokémon Showdown and does not import, visit the [Troubleshooting](https://github.com/architdate/PKHeX-Plugins/wiki/FAQ-and-Troubleshooting#troubleshooting) section to learn how to get more help.
+If your set is legal on Pokémon Showdown and does not import, visit the [Troubleshooting](https://github.com/santacrab2/PKHeX-Plugins/wiki/FAQ-and-Troubleshooting#troubleshooting) section to learn how to get more help.
