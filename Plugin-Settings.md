@@ -11,7 +11,8 @@ These can be accessed under `Tools > Auto-Legality Mod > Plugin Settings`.
 ### Development  
 - **EnableDevMode**: DEVELOPERS ONLY. This setting ignores version mismatch errors between PKHeX.Core and Auto-Legality Mod, and skips Switch connection checks for correct game, correct versions, and correct sys-botbase. This should only be used if you understand what you have chosen to ignore; you may cause bad behavior in-game by writing into unknown RAM if you continue using this normally without understanding what you have done.
 
-### Customization  
+### Customization
+- **ForceLevel100for50**: Up levels requests set to level 50 to level 100.  
 - **ForceSpecifiedBall**: Attempts to use `Ball:` to specify the Poké Ball if legal.
 - **PrioritizeGame** / **PrioritizeGameVersion**:
     - If **PrioritizeGame** is set to `False`, ALM will ignore **PrioritizeGameVersion** and look for Pokémon encounters starting from the most recent game to the oldest game.
@@ -25,23 +26,24 @@ These can be accessed under `Tools > Auto-Legality Mod > Plugin Settings`.
 - **PrioritizeEncounter**: Allows the user to set a custom priority order of encounters that will be used to generate Pokémon.
 - **EnableEasterEggs**: Produces an Easter Egg Pokémon if the provided set is illegal.
 - ** Timeout**: Maximum time in seconds to try a Pokémon set. This prevents the plugin from hanging on bad sets, but can fail to generate extremely niche sets if set to low.
-- **UseXOROSHIRO**: Generates legal nonshiny raid Pokémon based on the game's RNG. Due to the restrictions of Xoroshiro, Pokémon IVs will very likely be imperfect and then Hyper Trained afterwards.
 
 ### Living Dex  
 - **Include Forms**: Generates all alternate forms for available species. Some games/generations may not have enough box space for all of them.
 - **SetShiny**: Try to generate Living Dex Pokémon as shiny if possible.
+- **NativeOnly**: Only generates Pokemon available in the game version pair.
+- **SetAlpha**: Generates Alpha encounters from LA if possible.
 
 ### Miscellaneous  
-- **AllowMismatch**: If enabled, allows version mismatches between PKHeX and PKHeX-Plugins. Resets to warn again after each PKHeX.Core update.
 - **GPSSBaseURL**: Base URL for GPSS features.
 - **PromptForSmogonImport**: Used for `Generate Smogon Sets`. If set to true, ALM will ask for approval for each set before attempting to generate it.
 - **UseCompetitiveMarkings** / **UseMarkings**: If **UseMarkings** is enabled, markings will be applied when applicable for the Pokémon's IVs. These do not take Hyper Training into account and should not be confused with [Marks](https://bulbapedia.bulbagarden.net/wiki/Mark). 
     - If **UseMarkings** is enabled and **UseCompetitiveMarkings** is disabled, ALM uses PKHeX's default behavior.  An IV of 31 will be set to blue, and an IV of 0 will be set to red.
     - If **UseMarkings** and **UseCompetitiveMarkings** are both enabled, ALM sets IVs of 31 blue and IVs of 30 to red.
+- **RandomTypes**: Set what type of pokemon to create when creating a random team.
 
 ### Trainer Data  
 - **AllowTrainerOverride**: Accepts `OT:`, `TID:`, `SID:`, and `OTGender:` as additional elements of a Showdown set. These may not be preserved if it is not possible for legality.
 - **DefaultOT**: Default OT name to use while generating Pokémon if no trainer data is found.
 - **DefaultTID16**/**DefaultSID16**: Default 5 digit TID and SID to use while generating Pokémon if no trainer data is found.
     - Refer to [this image](https://github.com/kwsch/SysBot.NET/wiki/Legality#custom-trainer-data) to learn how to find these values; you should not be entering a 6 digit TID if you did this correctly.
-- **UseTrainerData**: Enables use of custom trainer data. See the [Using Custom Trainer Data](https://github.com/architdate/PKHeX-Plugins/wiki/Trainer-Data) page for how to set this up.
+- **UseTrainerData**: Enables use of custom trainer data. See the [Using Custom Trainer Data](https://github.com/santacrab2/PKHeX-Plugins/wiki/Trainer-Data) page for how to set this up.
