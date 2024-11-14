@@ -21,7 +21,7 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 - If you choose to use usb-botbase, follow the [setup instructions](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection).
 - You can connect to any of these games as long as Wi-Fi is active.
     - For SWSH, connecting requires you to be connected to online in-game. Alternatively, you can connect at any time if ldn_mitm is installed or if you are in native LAN mode. To enter LAN mode, go to `Options` in game and use ``L + R + Left Stick (Press)``.
-        - Note that the [official release of ldn_mitm](https://github.com/spacemeowx2/ldn_mitm/releases) may not work for this application. [This version](https://cdn.discordapp.com/attachments/401845190605668352/1078137835179217009/sd.zip) currently works for AMS 1.5.1 for FW 16.0.1.
+        - Note that the [official release of ldn_mitm](https://github.com/spacemeowx2/ldn_mitm/releases) may not work for this application. [This version](https://github.com/Lusamine/ldn_mitm/releases) is currently being maintained for Pokemon Tool usage.
     - BDSP, LGPE, LA, and SV should allow connecting at any time. LGPE editing may require you to not be looking at your box.
     - 3DS games allow connecting while connected online in-game, on the "Continue" screen at start, while the game is minimized and you are zoomed out to the Home screen.
     - NFC patching is available for SM/USUM; if you connect while the game is minimized or while you are online, LiveHeX will maintain its connectivity while you are in-game even if you are no longer online.
