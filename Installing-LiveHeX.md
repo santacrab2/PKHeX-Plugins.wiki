@@ -4,7 +4,7 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 
 ## Requirements  
 - Using LiveHeX implies that you have CFW installed on your console. This should be fairly obvious.
-- You must complete the [basic installation of PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins).
+- You must complete the [basic installation of PKHeX-Plugins](https://github.com/santacrab2/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins).
 - **sys-botbase** or **usb-botbase** is required for LiveHeX to communicate with the Switch.
    - **sys-botbase**: Download the latest version of ``sys-botbase.zip`` from [Releases](https://github.com/olliz0r/sys-botbase/releases/latest) and extract the contents to the root of your SD card. This connects on port 6000. Reboot your Switch afterwards.
    - **usb-botbase**: If you are unable to maintain a stable Wi-Fi connection, consider [usb-botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection) instead.
@@ -50,4 +50,4 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 - SV version 1.0.0 is not supported. Only versions 1.0.1 and later will work.
 
 ## My LiveHeX is still not working!  
-If you have read everything on this page, visit the [Troubleshooting](https://github.com/architdate/PKHeX-Plugins/wiki/FAQ-and-Troubleshooting#troubleshooting) section to learn how to get more help.
+If you have read everything on this page, visit the [Troubleshooting](https://github.com/santacrab2/PKHeX-Plugins/wiki/FAQ-and-Troubleshooting#troubleshooting) section to learn how to get more help.
