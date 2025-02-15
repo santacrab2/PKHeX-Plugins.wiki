@@ -53,7 +53,7 @@ As it says, you are running mismatched plugins. Please see the [Installation Gui
 ![shift](https://github.com/santacrab2/PKHeX-Plugins/assets/61223145/13b133bd-ee7a-4bb9-a8d4-4040e0eaf036)
 - On Switch, this means your RAM is displaced due to cheats, mods, or programs like CaptureSight and Tesla. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, Capturesight, or layeredFS / game mods. It is suggested that you remove these programs and reboot if you are still having problems, but you can temporarily disable all Atmosphère cheats by holding L while booting up the game.
 - A quick fix for extra things running on your Switch that are interfering is to remove everything from the `atmosphere/contents` folder except for sys-botbase (and ldn_mitm for SWSH), and reboot to see if it works. Then add things back until it breaks.
-- Also read the FAQ regarding [red boxes or Poké Ball icons](https://github.com/santacrab2/PKHeX-Plugins/wiki/FAQ-and-Troubleshooting/_edit#i-am-seeing-red-boxes-or-pok%C3%A9-ball-icons-when-i-connect-with-livehex).
+- Also read the FAQ regarding [red boxes or Poké Ball icons](https://github.com/santacrab2/PKHeX-Plugins/wiki/FAQ-and-Troubleshooting/#i-am-seeing-red-boxes-or-pok%C3%A9-ball-icons-when-i-connect-with-livehex).
 
 ### **I am seeing red boxes or Poké Ball icons when I connect with LiveHex.**  
 ![image](https://github.com/architdate/PKHeX-Plugins/assets/30205550/7715e9b7-85a0-47aa-8288-14523a5bc02c)  
