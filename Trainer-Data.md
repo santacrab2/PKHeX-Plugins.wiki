@@ -7,7 +7,7 @@ Once you have completed the [Basic Installation](https://github.com/santacrab2/P
 **YOU NEED TRAINER DATA FOR EVERY GAME THAT CAN TRANSFER POKEMON INTO YOUR CURRENT GAME.**  
 
 For example:  
-If you are generating in Pokémon Ultra Sun, then you need to have Trainer Data for every game from gen 1 to gen 7. Pokémon from all of these games can be transferred to Ultra Sun, so if the mod picks any of these games, it will use "PKHeX" if you did not provide any trainer data.
+If you are generating in Pokémon Ultra Sun, then you need to have Trainer Data for every game from gen 1 to gen 7. Pokémon from all of these games can be transferred to Ultra Sun, so if the mod picks any of these games, it will use DefaultOT from Plugin Settings if you did not provide any trainer data.
 
 ## Overview and Setup  
 Trainer data (TID, SID, OT, Gender) can be customized with the following steps:
@@ -25,8 +25,7 @@ Trainer data (TID, SID, OT, Gender) can be customized with the following steps:
 ### Further Notes  
 Trainer data is game version specific. **You must add Pokémon from every game where you want custom trainer data.** This is the order that trainer data is selected:
 - If trainer data exists for the same game version that the Pokémon is generated from, it will be used. If multiple trainer details exist for the same game, the mod will randomly choose one of the available details.
-- If there is no trainer data for the same game version, it will attempt to use the trainer data from a game in the same generation.
-- If none of the above apply, no trainer data will be used, and you will get default PKHeX trainer data!
+- If there is no trainer data for the same game version, it will use the DefaultOT from the plugin settings.
 
 Your `trainers` folder should only contain Pokemon files. An example `trainers` folder is shown here!
 ![trainers folder](https://i.imgur.com/A4sl7Hd.png)
