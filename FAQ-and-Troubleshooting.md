@@ -50,7 +50,7 @@ Example of an error when connecting to LGPE on version 1.0.0, which is unsupport
 As it says, you are running mismatched plugins. Please see the [Installation Guide](https://github.com/santacrab2/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins#manual-installation-or-installing-older-releases) to learn how to match the version number with PKHeX's release number. If there is no matching version for the latest PKHeX, either use an older version of PKHeX or wait for an update to PKHeX-Plugins.
 
 ### **PKHeX-Plugins is telling me that a possible RAM shift is detected.**  
-![image](https://github.com/santacrab2/PKHeX-Plugins/assets/61223145/13b133bd-ee7a-4bb9-a8d4-4040e0eaf036)
+![image](https://github.com/santacrab2/PKHeX-Plugins/assets/61223145/13b133bd-ee7a-4bb9-a8d4-4040e0eaf036.png)
 - On Switch, this means your RAM is displaced due to cheats, mods, or programs like CaptureSight and Tesla. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, Capturesight, or layeredFS / game mods. It is suggested that you remove these programs and reboot if you are still having problems, but you can temporarily disable all Atmosphère cheats by holding L while booting up the game.
 - A quick fix for extra things running on your Switch that are interfering is to remove everything from the `atmosphere/contents` folder except for sys-botbase (and ldn_mitm for SWSH), and reboot to see if it works. Then add things back until it breaks.
 - Also read the FAQ regarding [red boxes or Poké Ball icons](https://github.com/santacrab2/PKHeX-Plugins/wiki/FAQ-and-Troubleshooting/#i-am-seeing-red-boxes-or-pok%C3%A9-ball-icons-when-i-connect-with-livehex).
