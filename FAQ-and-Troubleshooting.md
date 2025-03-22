@@ -33,7 +33,7 @@ Same as above. Your Pokémon likely has specific PIDIV requirements. Refer to th
 You need to follow the link to download a compatible version (usually the latest), install it, and reboot your Switch.
 
 ### **PKHeX-Plugins is telling me that the detected game does not match the current save file. (The top of the window says "Forced" for the game version.)**  
-![sav-version](https://github.com/architdate/PKHeX-Plugins/assets/61223145/58744248-1ed9-4f1c-9019-1fc403b48984)
+![sav-version](https://github.com/architdate/PKHeX-Plugins/assets/61223145/58744248-1ed9-4f1c-9019-1fc403b48984)<br>
 This happens if you are running the plugins from the wrong blank save (e.g. trying to connect to BDSP from a SWSH save). From the main PKHeX menu, go to `Options > Settings` and change the blank save version to match the game you are connecting to.
 
 ### **PKHeX-Plugins is telling me that the detected game version is not supported.**  
