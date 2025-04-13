@@ -1,11 +1,6 @@
 ## Export Box to ALM Showdown Template  
 Exports all Pokémon from the current box using ALM's Showdown template. This includes the standard Showdown set data as well as extra information for `Ball:`, `Language:`, `OT:`, `TID:`, `SID:`, and `OTGender:`.  These templates can then be shared with other users and others applications. They can also be used on Pokémon Showdown, which ignores the extra fields.
 
-## GPSS Tools  
-FlagBrew's [Global PKSM Sharing Service (GPSS)](https://flagbrew.org/gpss/) is a Pokémon sharing platform managed by the FlagBrew team.
-- **Upload to GPSS:** Uploads the Pokémon that is currently being edited in the left tab to GPSS. 
-- **Import from GPSS URL:** Imports a URL from GPSS into the active Pokémon panel. The URL should look like `https://flagbrew.org/gpss/view/7086868751`.
-
 ## Import PGL Rental Teams
 Parses QR code obtained through the Global Link website and generates a team using it. The PGL website has shut down, but teams can still be generated with old QR codes. Have the QR code copied to your clipboard when using this functionality.
 
