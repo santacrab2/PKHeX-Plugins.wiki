@@ -13,6 +13,7 @@
 * This feature is available under `Tools > Auto-Legality Mod > Generate Transfer Dex`.
 * The Generate Transfer Dex tool fills your boxes with a living Pokédex including all species available in the transfer destination save file.
     * e.g. All the pokemon species in BDSP that can transfer into SV.
+* TransferVersion is set in the Plugin Settings.
 ## Generate Smogon Sets  
 * This feature pulls all the sets from the Smogon StrategyDex for a specific Pokémon and generation and converts them into legal Pokémon in your save file.
 * To use this, first go to `Options > Settings > Blank Save Version` and pick a game for the appropriate generation and Pokémon.
