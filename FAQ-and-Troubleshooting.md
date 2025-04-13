@@ -92,4 +92,4 @@ You need to disable "Read on Changed Box" so changing the box does not erase the
 # I have read all of this, but nothing is working.  
 - If these still don't resolve your issue, come to the ALM Discord linked on the repository's [main page](https://github.com/santacrab2/PKHeX-Plugins#support-server).
 - Ask any PKHeX-Plugins questions in **#alm-livehex-help**.
-- Do **not** ask any PKHeX-Plugins (Auto-Legality Mod or LiveHeX) questions in **#general-pkhex** or any other channel in PKHeX Development Projects Server. Please join the support server The Sea Tavern.
+- Do **not** ask any PKHeX-Plugins (Auto-Legality Mod or LiveHeX) questions in **#general-pkhex** or any other channel in PKHeX Development Projects Server. **Please join the support server The Sea Tavern.**
