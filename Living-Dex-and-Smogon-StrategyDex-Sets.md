@@ -2,7 +2,12 @@
 * This feature is available under `Tools > Auto-Legality Mod > Generate Living Dex`.
 * The Generate Living Dex tool fills your boxes with a living Pokédex including all species available in the loaded save file. If NativeOnly is set, it will generate the regional form for the save.
 * This will overwrite any existing Pokémon in your boxes, so it is best to try this with an empty save file.
-* If you want a shiny living Pokédex, we recommend you learn to use the base PKHeX Batch Editor. Here is a [How to Use the Batch Editor in PKHeX tutorial](https://projectpokemon.org/tutorials/save-editing/using-pkhex/how-to-use-the-batch-editor-in-pkhex-r77/) from Project Pokémon.
+### Living Dex Settings
+* **Include Forms**: Generates all alternate forms for available species. Some games/generations may not have enough box space for all of them. <br>
+*if this is the case, ALM will offer to save the overflow into a folder of your choice*
+* **SetShiny**: Try to generate Living Dex Pokémon as shiny if possible.
+* **NativeOnly**: Only generates Pokemon available in the game version pair. Prefer the Regional Form for species with it for the current game version pair.
+* **SetAlpha**: Generates Alpha encounters from LA if possible.
 
 ## Generate Smogon Sets  
 * This feature pulls all the sets from the Smogon StrategyDex for a specific Pokémon and generation and converts them into legal Pokémon in your save file.
