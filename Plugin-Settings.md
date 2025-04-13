@@ -25,7 +25,7 @@ These can be accessed under `Tools > Auto-Legality Mod > Plugin Settings`.
 ### Legality  
 - **PrioritizeEncounter**: Allows the user to set a custom priority order of encounters that will be used to generate Pokémon.
 - **EnableEasterEggs**: Produces an Easter Egg Pokémon if the provided set is illegal.
-- ** Timeout**: Maximum time in seconds to try a Pokémon set. This prevents the plugin from hanging on bad sets, but can fail to generate extremely niche sets if set to low.
+- **Timeout**: Maximum time in seconds to try a Pokémon set. This prevents the plugin from hanging on bad sets, but can fail to generate extremely niche sets if set to low.
 
 ### Living Dex  
 - **Include Forms**: Generates all alternate forms for available species. Some games/generations may not have enough box space for all of them.
@@ -34,7 +34,6 @@ These can be accessed under `Tools > Auto-Legality Mod > Plugin Settings`.
 - **SetAlpha**: Generates Alpha encounters from LA if possible.
 
 ### Miscellaneous  
-- **GPSSBaseURL**: Base URL for GPSS features.
 - **PromptForSmogonImport**: Used for `Generate Smogon Sets`. If set to true, ALM will ask for approval for each set before attempting to generate it.
 - **UseCompetitiveMarkings** / **UseMarkings**: If **UseMarkings** is enabled, markings will be applied when applicable for the Pokémon's IVs. These do not take Hyper Training into account and should not be confused with [Marks](https://bulbapedia.bulbagarden.net/wiki/Mark). 
     - If **UseMarkings** is enabled and **UseCompetitiveMarkings** is disabled, ALM uses PKHeX's default behavior.  An IV of 31 will be set to blue, and an IV of 0 will be set to red.
