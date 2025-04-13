@@ -6,7 +6,7 @@
 * **Include Forms**: Generates all alternate forms for available species. Some games/generations may not have enough box space for all of them. <br>
 *if this is the case, ALM will offer to save the overflow into a folder of your choice*
 * **SetShiny**: Try to generate Living Dex Pokémon as shiny if possible.
-* **NativeOnly**: Only generates Pokemon available in the game version pair. Prefer the Regional Form for species with it for the current game version pair.
+* **NativeOnly**: Only generates Pokemon available in the game version pair. Will also Prefer the Regional Form for species with it for the current game version pair.
 * **SetAlpha**: Generates Alpha encounters from LA if possible.
 
 ## Generate Smogon Sets  
