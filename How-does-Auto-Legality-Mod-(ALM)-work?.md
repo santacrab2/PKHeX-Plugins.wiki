@@ -17,3 +17,9 @@ A Pokémon's trainer details (OT and TID) can be pulled from a directory of trai
     * Generation 8 BDSP Egg Pokémon will generate using Xorshift RNG. Most eggs will be 5 IV as a result.
     * Generation 9 SV Tera Raid Pokémon will generate using Xoroshiro RNG similar to SWSH Max Raids.
 * The priority of games for which the mod searches for encounters is from newest to oldest. This can be changed under the plugin settings.
+
+## Legalize Active Pokemon
+ALM will attempt to correct the values of the pokemon currently in the editor to return them to a legal state. To accomplish this goal and return a legal Pokemon ALM will strip the pokemon down to its basic Showdown Set and attempt to legalize in the same way that importing a set does. This will remove any extra cosmetic information that may potentially be causing the Pokemon to be illegal. 
+* Only uses basic showdown values. No ALM specific traits e.g. `Ball:`
+* Will use trainer info from folder or default depending on settings. Trainer info may change from the original entity if this differs
+* Attempts to use the current active Pokemon as a template for the new one to retain encounter information. e.g. wild vs egg encounter.
