@@ -42,6 +42,7 @@ PKHeX-Plugins only works with the matching version of PKHeX. This is how you can
 
 # Installing Bleeding Edge Releases
 **This is for testing new features only. NOT RECOMMENDED FOR GENERAL USE. DO NOT PROCEED UNLESS YOU ARE WILLING TO ACCEPT ERRORS.** Revert to stable builds if problems arise.
+1. Run setup_stable.exe and type 'dev' when prompted.
 1. To test PKHeX-Plugins on the latest commit, you must [build the plugins yourself](https://github.com/santacrab2/PKHeX-Plugins#building). If you do not know how to do this, this is likely not the version for you.
 1. Bleeding Edge PKHeX-Plugins should be paired with the [Development Build](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/) of PKHeX.
 
