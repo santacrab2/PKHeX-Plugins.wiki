@@ -25,6 +25,8 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
     - BDSP, LGPE, LA, and SV should allow connecting at any time. LGPE editing may require you to not be looking at your box.
     - 3DS games allow connecting while connected online in-game, on the "Continue" screen at start, while the game is minimized and you are zoomed out to the Home screen.
     - NFC patching is available for SM/USUM; if you connect while the game is minimized or while you are online, LiveHeX will maintain its connectivity while you are in-game even if you are no longer online.
+    - The 3DS games can maintain connectivity when resumed if the Rosalina debugger is enabled. To do this, wait for Wi-Fi to be connected (the top left bar will become blue), then hold `L + DDOWN + SELECT` to bring up the Rosalina menu. Navigate to `Debugger options...` and select `Enable debugger`. If you did this correctly, the local IP address of your console will now be visible on the top right of the Rosalina menu.<br>
+    ![](https://media.discordapp.net/attachments/972121728165765140/1373637193125331016/image.png?ex=682b22d3&is=6829d153&hm=9d7ae1980eb680894e908f42205553b08960461ee95d8a9e843a82e64ebaf218&=&format=webp&quality=lossless)
 - Click "Connect". The gray buttons should become active and any Pokémon in your box should appear if you did this correctly.  
 
 ## Features ##
