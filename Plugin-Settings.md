@@ -14,10 +14,8 @@ These can be accessed under `Tools > Auto-Legality Mod > Plugin Settings`.
 ### Customization
 - **ForceLevel100for50**: Up levels requests set to level 50 to level 100.  
 - **ForceSpecifiedBall**: Attempts to use `Ball:` to specify the Poké Ball if legal.
-- **PrioritizeGame** / **PrioritizeGameVersion**:
-    - If **PrioritizeGame** is set to `False`, ALM will ignore **PrioritizeGameVersion** and look for Pokémon encounters starting from the most recent game to the oldest game.
-    - If **PrioritizeGame** is set to `True` and **PrioritizeGameVersion** is set to `Any`, ALM will try to generate a Pokémon from the current loaded save game version first before checking other games.
-    - If **PrioritizeGame** is set to `True` and **PrioritizeGameVersion** is set to a specific game, ALM will try to generate a Pokémon from that game first.
+- **PrioritizeGame** / **PriortyOrder**:
+    - If **PrioritizeGame is set to **True** then the Game order set in **PriorityOrder** will be used instead of descending order.
 - **SetAllLegalRibbons**: Adds all ribbons that are legal according to PKHeX legality. In Generation 8 games, a random Mark will be added if it is legal. If you are setting ribbons with batch commands, disable this setting.
 - **SetBattleVersion**: If enabled, ALM will set all past-generation Pokémon as Battle Ready for games that support it.
 - **SetMatchingBalls**: Attempts to match a Poké Ball to the color of the Pokémon when legalizing. Nonshiny Pokémon colors are based on the Pokédex color, while shiny Pokémon colors are implemented specially for ALM.
