@@ -15,5 +15,6 @@
 * [Getting Started with Auto-Legality Mod](https://github.com/santacrab2/PKHeX-Plugins/wiki/Getting-Started-with-Auto-Legality-Mod)
 * [ALM Showdown Sets for Further Customization](https://github.com/santacrab2/PKHeX-Plugins/wiki/ALM-Showdown-Sets)
 * [Generating a Living Dex](https://github.com/santacrab2/PKHeX-Plugins/wiki/Living-Dex-and-Smogon-StrategyDex-Sets#generate-living-dex)
+* [Generating a Transfer Dex](https://github.com/santacrab2/PKHeX-Plugins/wiki/Living-Dex-and-Smogon-StrategyDex-Sets#generate-transfer-dex)
 * [Generating Smogon StrategyDex Sets](https://github.com/santacrab2/PKHeX-Plugins/wiki/Living-Dex-and-Smogon-StrategyDex-Sets#generate-smogon-sets)
 * [Less Used Features](https://github.com/santacrab2/PKHeX-Plugins/wiki/Less-Used-Features)
