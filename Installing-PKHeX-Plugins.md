@@ -11,7 +11,7 @@ This installation method simply requires you to download an exe and run it. If y
 
 1. Put `ALM_setup.exe` in a clean, empty folder. Be sure that you are in a location where you have permissions. Good locations are within your Documents folder or on your Desktop. Do not place this folder in OneDrive or in any system location such as System32.
 1. **Warning**: The next step will close all open PKHeX windows. Save your progress before continuing.
-1. Double-click `almsetup_stable.exe`. Allow the program to run. This should install stable PKHeX-Plugins properly and complete all other tasks required.
+1. Double-click `ALM_setup.exe`. Allow the program to run. This should install stable PKHeX-Plugins properly and complete all other tasks required.
     - If this fails, then the latest version of PKHeX does not match the latest version of Auto-Legality Mod. Read the section below for manual installation.
 
 [Here is a video of the above 4 steps if it is still confusing.](https://user-images.githubusercontent.com/30205550/227678351-78c8f80b-9233-4942-8a95-0bf849322458.gif) **Essentially, you are downloading a file and double-clicking it.**  
