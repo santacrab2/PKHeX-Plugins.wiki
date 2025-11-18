@@ -6,7 +6,7 @@ To update, simply redo the installation in a new, empty folder. Move the ``train
 ## Automatic Installation (only if latest release matches latest PKHeX)  
 This installation method simply requires you to download an exe and run it. If you still cannot get this to work or if both latest versions are not the same, follow the [Manual Installation](https://github.com/santacrab2/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins#manual-installation-or-installing-older-releases).  
 
-1. Download the `almsetup_stable.exe` executable from the [Releases page](https://github.com/santacrab2/PKHeX-Plugins/releases). Do not download the source code.  
+1. Download the `ALM_setup.exe` executable from the [Releases page](https://github.com/santacrab2/PKHeX-Plugins/releases). Do not download the source code.  
    ![](https://raw.githubusercontent.com/santacrab2/Resources/refs/heads/main/image.png)  
 
 1. Put `ALM_setup.exe` in a clean, empty folder. Be sure that you are in a location where you have permissions. Good locations are within your Documents folder or on your Desktop. Do not place this folder in OneDrive or in any system location such as System32.
