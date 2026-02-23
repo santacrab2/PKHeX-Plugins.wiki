@@ -1,6 +1,7 @@
 LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of box Pokémon. This is optimized for use in Sword/Shield, Brilliant Diamond/Shining Pearl, Legends: Arceus, and Scarlet/Violet, but has limited use with Generation 6-7 on 3DS (via NTR) and with LGPE on Switch. 
 
-![image](https://user-images.githubusercontent.com/30205550/227679804-2f13ea41-ae6a-4859-8f4a-259245711d50.png)
+<img width="413" height="317" alt="newlivehex" src="https://github.com/user-attachments/assets/886a09bd-58c6-4e5f-b042-f121b72d8a6e" />
+<img width="415" height="317" alt="newlivehex2" src="https://github.com/user-attachments/assets/f22f8ce0-7428-4695-811d-1a1002d506a6" />
 
 ## Requirements  
 - Using LiveHeX implies that you have CFW installed on your console. This should be fairly obvious.
