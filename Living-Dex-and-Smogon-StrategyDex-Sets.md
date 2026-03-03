@@ -1,7 +1,6 @@
 ## Generate Living Dex  
 * This feature is available under `Tools > Auto-Legality Mod > Generate Living Dex`.
 * The Generate Living Dex tool fills your boxes with a living Pokédex including all species available in the loaded save file. If NativeOnly is set, it will generate the regional form for the save.
-* This will overwrite any existing Pokémon in your boxes, so it is best to try this with an empty save file.
 ### Living Dex Settings
 * **Include Forms**: Generates all alternate forms for available species. Some games/generations may not have enough box space for all of them. <br>
 *if this is the case, ALM will offer to save the overflow into a folder of your choice*
