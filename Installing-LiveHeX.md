@@ -38,7 +38,7 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 - **Write Current Box**: Copies the entire current box in PKHeX to the corresponding box in game.
 - **Read/Write from Slot**: Self-explanatory.
 - **Read from Offset**: Allows reading a Pokémon from an arbitrary offset in memory.
-- **RAM Editor**: Arbitrary RAM reading/writing. Be careful with this if you do not understand it.
+- **RAM Editor**: Arbitrary RAM reading/writing. Be careful with this if you do not understand it. Hold `ctrl` and click Update to write without closing.
 - **Pointer Lookup**: Arbitrary pointer reading/writing. Be careful with this if you do not understand it.
     - Copy Address: Copies the heap address that the pointer resolves to. Hold `ctrl` and click to get absolute, heap, and heap base addresses.
     - Edit RAM: Opens a window to edit the RAM at the specified pointer. This uses the `Size` setting from the RAM Editor section. This window also allows for automatically refreshing the bytes at the address of interest.
