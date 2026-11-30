@@ -1,7 +1,7 @@
 # Installing Stable Releases
 Stable builds are recommended for the vast majority of users. They are are posted on GitHub. Please note that you must install the correct stable release of PKHeX-Plugins for each stable version of PKHeX. Mismatched plugins will not work.
 
-To update, simply redo the installation in a new, empty folder. Move the ``trainers`` folder along with any other folders from your PKHeX installation from your old PKHeX directory and discard the rest.
+To update, simply drop the new AutoModPlugins.dll into the plugins folder.
 
 ## Manual Installation or Installing Older Releases  
 These are the installation instructions for manually installing the plugins.  
